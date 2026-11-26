@@ -1,6 +1,6 @@
 # Four writing moves and when to use them
 
-These notes describe choices in the supplied papers, not universal prescriptions. The sample sentences are original illustrations, not quotations or evidence of RoboEden results.
+These notes describe choices in the supplied papers, not universal prescriptions. The sample sentences are original illustrations, not quotations or reported findings.
 
 ### 1. Concrete task → missing information → formal problem
 

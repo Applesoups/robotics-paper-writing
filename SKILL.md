@@ -1,9 +1,11 @@
 ---
 name: robotics-paper-writing
-description: Draft and revise English robotics research papers in LaTeX from an approved outline or experimental evidence. Use for abstracts, introductions, problem settings, methods, related work, captions, and results. Focus on robot behavior, precise scientific contrasts, and claims supported by the stated evaluation.
+description: Draft and revise RSS 2027 Stage 1 robotics manuscripts in LaTeX from an approved outline or experimental evidence. Use for abstracts, introductions, problem settings, methods, related work, captions, and results. Focus on robot behavior, precise scientific contrasts, and claims supported by the stated evaluation.
 ---
 
-# Robotics paper writing
+# Robotics paper writing for RSS 2027
+
+For Stage 1, apply the [venue guide](references/rss-2027-stage-1.md) first. Prioritize a complete problem statement, explicit hypotheses, the core method, and the most informative available evidence. Treat the papers below as writing examples, not as models for submission length.
 
 Write for a reader who needs to understand what the robot must do, why that is difficult, what the system changes, and what the experiments actually establish. Borrow argumentative moves, never distinctive phrases or scientific claims. [Four annotated models](references/style-models.md) show when each move earns its place.
 
@@ -25,7 +27,7 @@ Weight the [annotated papers](references/style-models.md) by publication year: n
 | Introduction | Move from a recognizable task demand to the capability it requires. If the difficulty is not obvious, give one situation that exposes it. Group existing approaches by a consequential assumption, with citations after the claim; name individual systems only when the distinction requires it. | Does the remaining difficulty motivate this design, or merely announce a “gap”? |
 | Contributions | Give one sentence per contribution. Identify the artifact or capability and its distinguishing property. Keep implementation steps in Methods and unmeasured impact out of this list. | Are these distinct contributions rather than three descriptions of the same pipeline? |
 | Related work | Compare like with like along one axis at a time: input supervision, information available to the planner, or evaluation setting. Acknowledge what the closest approach already achieves before drawing the boundary. | Which assumption or capability differs? |
-| Problem setting | Define the environment, information available, required output, and objective independently of the chosen algorithm. Introduce symbols where used. Distinguish one development scene from a set of evaluation environments; an objective to reduce cost is not a fixed budget. | Could another method solve the same stated problem? |
+| Problem setting | Define the environment, information available, required output, and objective independently of the chosen algorithm. Introduce symbols where used. Distinguish assumptions from objectives and evaluation conditions. | Could another method solve the same stated problem? |
 | Method | Open a subsection with its technical purpose. Name the input, the decisive operation, and the output used by the next component. For closed-loop control, state what observation can change the next decision. | Can the reader follow one intermediate result all the way to a robot action? |
 | Evaluation and captions | Organize around the question answered. Name the test condition, comparator, metric, and direction before interpreting the difference. In captions, identify what each panel varies or measures and the relevant contrast; do not repeat the whole results paragraph. | Is this evidence of task success, transfer, planning cost, or only a component property? |
 | Discussion | State where the result holds and one concrete condition under which the approach remains untested or fails. Distinguish observed failure from a proposed explanation. | What would the reader be wrong to infer from the evidence? |

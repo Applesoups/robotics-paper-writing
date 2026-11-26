@@ -1,4 +1,6 @@
-# Robotics Paper Writing
+# Robotics Paper Writing — RSS 2027
+
+This branch adapts the general writing skill to **RSS 2027 Stage 1**. Start with the [conference requirements and editing checklist](references/rss-2027-stage-1.md), then use [SKILL.md](SKILL.md) for drafting and revision. For venue-independent guidance, use the [main branch](https://github.com/Applesoups/robotics-paper-writing/tree/main).
 
 A Markdown skill for drafting and revising English robotics papers in LaTeX. It helps a writer connect what a robot must do to a specific design choice, then distinguish what the design is intended to achieve from what the experiments actually show.
 
